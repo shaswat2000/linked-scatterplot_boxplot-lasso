@@ -1,0 +1,77 @@
+.myContainer {
+    width: 1900px;
+    margin: 10px;
+}
+
+.Panel{
+    margin: 5px;
+    width: 900px;
+    padding: 10px;
+    float: left;
+}
+
+.PanelInternal{
+    /* width: 580px; */
+    height:750px;
+    background-color: white;
+    border: 1px solid lightgray;
+    border-radius: 3px;
+}
+
+.dropdown {
+    width: 200px;
+    height: 30px;
+    padding: 2px;
+}
+
+.lasso-path {
+  pointer-events: none;
+  transition: opacity 0.15s ease-out;
+}
+
+.lasso-layer {
+  cursor: crosshair;
+}
+
+#boxplot svg {
+  font-family: sans-serif;
+}
+.box rect:hover {
+  opacity: 0.9;
+  stroke-width: 2;
+}
+
+.panel {
+  padding: 10px 15px;
+  background-color: #f8f9fa;
+  font-family: 'Inter', sans-serif;
+  font-weight: 500;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+}
+
+.panel-controls {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap; /* allows wrapping on small screens */
+  gap: 15px; /* spacing between each label-select pair */
+  margin-top: 8px;
+}
+
+.panel-controls label {
+  font-size: 13px;
+  color: #333;
+}
+
+.dropdown {
+  padding: 3px 6px;
+  font-size: 13px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+  background: white;
+  cursor: pointer;
+}
+
+.dropdown:hover {
+  border-color: steelblue;
+}

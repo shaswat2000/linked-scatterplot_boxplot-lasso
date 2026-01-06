@@ -1,0 +1,54 @@
+<html>
+    <head>
+        <title>D3 Transitions</title>
+        <script src="https://d3js.org/d3.v7.min.js"></script>
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0/dist/css/bootstrap.min.css" />
+        <link rel="stylesheet" type="text/css" href="sshriv34.css"></script>
+    </head>
+    <body>
+        <div class="myContainer">
+            <h1 class="text-center">D3 Transitions and Lassoing</h1>
+            <!-- <h3 class="text-center">Shaswat Shrivastava - sshriv34@asu.edu</h3> -->
+            <hr>
+            <div class="" style="margin: 10px 10px 10px 70px;">
+                <h3>Control Panel</h3>
+                <br>
+                <div class="panel-controls">
+                    <label for="Dataset">Choose a Dataset:</label>
+                    <select id="Dataset" class="dropdown">
+                    <option value="data1">Penguins Cleared</option>
+                    <option value="data2">Pokemon with stats</option>
+                    <option value="data3">Test1</option>
+                    <option value="data4">Test2</option>
+                    </select>
+
+                    <label for="X Attribute">X Attribute:</label>
+                    <select id="X Attribute" class="dropdown"></select>
+
+                    <label for="Y Attribute">Y Attribute:</label>
+                    <select id="Y Attribute" class="dropdown"></select>
+
+                    <label for="Color">Color:</label>
+                    <select id="Color" class="dropdown"></select>
+
+                    <label for="Boxplot">Boxplot:</label>
+                    <select id="Boxplot" class="dropdown"></select>
+                </div>
+                </div>
+            <br>
+            <br>
+            <br>
+            <div style="margin: 10px 10px 10px 30px">
+            <div class="Panel border border-dark rounded bg-light shadow-sm">
+                <p id = "numberofpoints">Scatter Plot</p>
+                <div id="scatterplot" class="PanelInternal"></div>
+            </div>
+            <div class="Panel border border-dark rounded bg-light shadow-sm">
+                <p>Box Plot</p>
+                <div id="boxplotfig" class="PanelInternal"></div>
+            </div>
+            </div>
+        </div>
+        <script src="sshriv34.js"></script>
+    </body>
+</html>
